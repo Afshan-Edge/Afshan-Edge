@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Afshan Asif 👋
 
-<!--
-**Afshan-Edge/Afshan-Edge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
+- Python Developer specializing in **AI Agents & Chatbots**  
+- Skilled in **Data Visualization, Automation & Machine Learning**  
+- Passionate about turning ideas into **intelligent, real-world solutions**
 
-Here are some ideas to get you started:
+## 🚀 Current Focus
+- Building **AI-powered chatbots** & **automation agents**  
+- Exploring **Python, NLP & conversational AI**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** Python, JavaScript (basic), SQL (intermediate)  
+- **AI & ML:** OpenAI APIs, LangChain (planned), TensorFlow (exploring)  
+- **Data Tools:** Tableau, Looker Studio, Power Query  
+
+## 📌 Featured Projects
+- **AI Chatbot Agent** – Interactive assistant powered by Python  
+- **Automation Script Library** – Python-based task automation  
+- **Data Viz Portfolio** – Dashboards & BI visualizations  
+
+## 🌱 Learning Journey
+- Diving deeper into **AI Agent frameworks & advanced Python**  
+- Exploring **generative AI & custom LLM tools**  
+
+## 📫 Connect With Me
+- **LinkedIn:** [https://www.linkedin.com/in/afshanasifbutt/]  
+ 
